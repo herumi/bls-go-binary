@@ -85,7 +85,8 @@ jobs:
           make
           make clean
           # build linux/arm64
-          sudo apt-get install gcc-multilib g++-aarch64-linux-gnu
+          # gcc-multilib conflicts with the cross compiler packages
+          sudo apt-get install -y g++-aarch64-linux-gnu
           make aarch64
 
           git config user.name github-actions
