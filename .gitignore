@@ -1,3 +1,5 @@
 ios
 iossimulator
 obj/mcl-*/
+obj/ios-*/
+obj/iossimulator-*/
