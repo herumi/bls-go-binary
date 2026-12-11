@@ -82,12 +82,12 @@ make ios
 ```
 
 # how to release (internal notification)
+Run the `Release` workflow on master with a version `vX.Y.Z`.
+It builds the libraries, merges master into the release branch, commits the libraries and makes the tag.
 ```
-git checkout -b release
-git reset --hard origin/release
-git merge origin/master
-git push origin release
+gh workflow run release.yml -f version=vX.Y.Z
 ```
+The libraries for all platforms are also built on every push (`build.yml`), so try changes on the dev branch before merging them into master.
 
 # Author
 
